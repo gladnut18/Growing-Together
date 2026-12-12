@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="An educator and family guide to social-emotional learning, milestones, self-regulation, and supportive classroom practices.">
+<title>Growing Together | Social & Emotional Learning</title>
+<style>
+:root{--ink:#23334a;--muted:#5d6b7d;--cream:#fbf8f1;--paper:#fff;--teal:#247c78;--teal2:#e3f3ef;--coral:#e77c68;--coral2:#fff0eb;--gold:#e6b84e;--gold2:#fff6d9;--lav:#eee9fa;--line:#e7e5df;--shadow:0 14px 40px rgba(35,51,74,.09);--radius:22px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+a{color:#176d6a;text-underline-offset:3px}a:hover{color:#124e4c} .wrap{width:min(1120px,calc(100% - 40px));margin:auto}
+header{position:sticky;top:0;z-index:10;background:rgba(251,248,241,.93);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;font-weight:850;letter-spacing:-.03em}.brandmark{width:38px;height:38px;border-radius:13px;background:var(--teal);display:grid;place-items:center;color:white;font-size:20px}
+nav{display:flex;flex-wrap:wrap;gap:18px}nav a{text-decoration:none;color:var(--ink);font-size:13px;font-weight:750}
+.hero{padding:72px 0 54px;background:radial-gradient(circle at 85% 20%,#fbe7c5 0,transparent 25%),radial-gradient(circle at 8% 90%,#d9efea 0,transparent 28%),var(--cream)}
+.hero-grid{display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center}
+.eyebrow{color:var(--teal);font-size:12px;font-weight:850;letter-spacing:.15em;text-transform:uppercase}
+h1{font-size:clamp(42px,6vw,68px);line-height:1.02;letter-spacing:-.055em;margin:14px 0 20px;max-width:700px}
+.lead{font-size:19px;color:var(--muted);max-width:650px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.btn{display:inline-block;text-decoration:none;border-radius:999px;padding:12px 19px;font-weight:800;font-size:14px}.primary{background:var(--teal);color:white}.secondary{border:1px solid #b9c8c3;color:var(--ink);background:white}
+.art{background:#e3f3ef;border-radius:34px;padding:24px;min-height:320px;display:grid;place-items:center;box-shadow:var(--shadow);position:relative;overflow:hidden}
+.art:before,.art:after{content:"";position:absolute;border-radius:50%;background:#f8d9cb;opacity:.8}.art:before{width:125px;height:125px;right:-35px;top:-25px}.art:after{width:85px;height:85px;left:-20px;bottom:-15px;background:#f5d990}
+.art svg{width:min(100%,420px);height:auto;position:relative;z-index:1}
+section{padding:68px 0;scroll-margin-top:85px}.section-head{max-width:760px;margin-bottom:30px}.section-head h2{font-size:clamp(30px,4vw,43px);letter-spacing:-.04em;line-height:1.1;margin:9px 0 12px}.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:var(--paper);border:1px solid var(--line);border-radius:var(--radius);padding:23px;box-shadow:0 6px 20px rgba(35,51,74,.035)}
+.card h3{font-size:20px;line-height:1.2;margin:8px 0 10px;letter-spacing:-.02em}.card p{color:var(--muted);margin:0 0 12px}.tag{display:inline-block;border-radius:999px;padding:5px 10px;font-size:11px;font-weight:850;letter-spacing:.06em;text-transform:uppercase;background:var(--teal2);color:#176d68}
+.icon{font-size:28px;display:block;margin-bottom:8px}.tint-coral{background:var(--coral2)}.tint-gold{background:var(--gold2)}.tint-lav{background:var(--lav)}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:22px;align-items:stretch}.panel{border-radius:var(--radius);padding:28px;background:white;border:1px solid var(--line)}.panel h3{margin:0 0 10px;font-size:21px}.panel p{color:var(--muted)}.callout{border-left:4px solid var(--coral);background:var(--coral2);padding:17px 19px;border-radius:0 14px 14px 0;margin-top:20px}
+.stage{display:grid;grid-template-columns:250px 1fr;gap:24px;margin:18px 0;background:white;border:1px solid var(--line);border-radius:26px;overflow:hidden;box-shadow:0 8px 24px rgba(35,51,74,.04)}
+.stage-side{padding:27px;background:var(--teal2)}.stage:nth-of-type(2) .stage-side{background:var(--gold2)}.stage:nth-of-type(3) .stage-side{background:var(--lav)}
+.stage-side .emoji{font-size:42px}.stage-side h3{font-size:25px;line-height:1.1;margin:12px 0 8px}.age{font-size:13px;font-weight:800;color:var(--muted)}
+.stage-content{padding:26px 28px}.stage-content h4{margin:0 0 9px;font-size:15px;color:var(--teal);text-transform:uppercase;letter-spacing:.08em}.stage-content ul{margin:0 0 20px;padding-left:21px}.stage-content li{margin:5px 0}.activity-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.activity{background:#f8f7f3;border-radius:15px;padding:15px}.activity b{display:block;margin-bottom:4px}.activity p{margin:0;color:var(--muted);font-size:14px}
+.selfreg{background:#20384a;color:white}.selfreg .section-head p{color:#d2dde5}.selfreg .eyebrow{color:#a9e1d6}.selfreg .card{background:#2b4659;border-color:#466072;box-shadow:none}.selfreg .card p{color:#d5e0e6}.selfreg .card h3{color:white}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.step{background:#2b4659;border:1px solid #466072;border-radius:20px;padding:21px}.num{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:#bde5dc;color:#20384a;font-weight:900;margin-bottom:12px}
+.family{background:#fff}.family-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.family-card{padding:22px;border-radius:20px;border:1px solid var(--line);background:var(--cream)}.family-card h3{margin:7px 0;font-size:19px}.family-card li{margin:6px 0;color:var(--muted)}
+.warning{background:#fff0ed;border:1px solid #f4c5ba;border-radius:22px;padding:25px}.warning h3{color:#9c3c30;margin-top:0}.warning p{color:#65423d}.crisis{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.crisis span{background:white;border:1px solid #efc4bb;border-radius:12px;padding:10px 13px;font-weight:800;color:#7b3028}
+.references{display:grid;gap:14px}.ref{padding:17px 19px;background:white;border:1px solid var(--line);border-radius:15px;color:var(--muted);font-size:14px}.ref strong{color:var(--ink)}footer{padding:32px 0;background:#20384a;color:#d5e0e6;font-size:13px}footer a{color:#bde5dc}
+.small{font-size:13px;color:var(--muted)}.toplink{float:right;font-size:13px;font-weight:800;text-decoration:none}
+@media(max-width:850px){.hero-grid,.split{grid-template-columns:1fr}.grid,.family-grid,.steps{grid-template-columns:1fr 1fr}.stage{grid-template-columns:1fr}.stage-side{padding:22px}.art{min-height:250px}}
+@media(max-width:600px){.wrap{width:min(100% - 28px,1120px)}.nav{align-items:flex-start;padding:13px 0;flex-direction:column}.nav nav{gap:10px 14px}.hero{padding:48px 0 35px}.grid,.family-grid,.steps,.activity-grid{grid-template-columns:1fr}section{padding:50px 0}.stage-content{padding:22px}.lead{font-size:17px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+  <div class="brand"><span class="brandmark">✿</span> Growing Together</div>
+  <nav aria-label="Main navigation">
+    <a href="#why">Why SEL</a><a href="#stages">Milestones</a><a href="#regulation">Self-regulation</a><a href="#families">For families</a><a href="#safety">Mental health</a><a href="#sources">Sources</a>
+  </nav>
+</div></header>
+
+<main>
+<section class="hero" id="top"><div class="wrap hero-grid">
+ <div><div class="eyebrow">A practical guide for educators & families</div>
+  <h1>Growing social and emotional strength, together.</h1>
+  <p class="lead">Social and emotional learning helps children understand feelings, build caring relationships, make thoughtful choices, and manage challenges. These skills are learned over time—with supportive adults, safe relationships, and intentional practice.</p>
+  <div class="actions"><a class="btn primary" href="#stages">Explore developmental stages ↓</a><a class="btn secondary" href="#families">Family strategies</a></div>
+ </div>
+ <div class="art" aria-label="Illustration of a caring adult and child surrounded by hearts and leaves">
+ <svg viewBox="0 0 440 320" role="img" aria-hidden="true">
+  <circle cx="220" cy="154" r="120" fill="#c8e6df"/>
+  <path d="M86 273c12-61 54-92 110-92s99 31 111 92" fill="#247c78"/>
+  <path d="M173 196c-6 31-1 49 47 68 43-20 49-41 44-68" fill="#f0b69e"/>
+  <circle cx="220" cy="116" r="57" fill="#9c604b"/><path d="M165 111c-4-53 32-75 70-65 32 8 48 32 42 66-18-4-30-18-38-33-20 22-43 32-74 32" fill="#26364a"/>
+  <circle cx="201" cy="121" r="4" fill="#23334a"/><circle cx="239" cy="121" r="4" fill="#23334a"/><path d="M207 143q13 12 26 0" fill="none" stroke="#713f36" stroke-width="4" stroke-linecap="round"/>
+  <path d="M268 241c-5-42 15-69 48-72 32-3 52 22 51 57-1 28-19 49-48 49-28 0-46-12-51-34" fill="#e7b08e"/>
+  <path d="M272 221c1-31 21-51 49-49 22 1 38 18 43 42-20 2-38-7-49-22-10 17-25 25-43 29" fill="#47372f"/>
+  <path d="M279 275c-7-24-2-37 19-46 19-8 41-4 55 9 15 13 22 34 23 48H276z" fill="#e77c68"/>
+  <path d="M143 81c-21-24-54-1-32 25 10 12 30 24 30 24s21-12 31-24c21-26-9-49-29-25" fill="#e77c68"/>
+  <path d="M333 69c-15-17-38-1-23 18 7 8 21 17 21 17s15-9 22-17c15-19-7-35-20-18" fill="#e6b84e"/>
+  <path d="M75 196q-20-30 0-53 20 23 0 53m0 0q24-16 42-4-16 23-42 4" fill="#6ba99a"/>
+  <path d="M375 157q-20-30 0-53 20 23 0 53m0 0q24-16 42-4-16 23-42 4" fill="#6ba99a"/>
+  <circle cx="105" cy="262" r="7" fill="#e6b84e"/><circle cx="351" cy="39" r="6" fill="#e77c68"/><circle cx="393" cy="254" r="8" fill="#e6b84e"/>
+ </svg></div>
+</div></section>
+
+<section id="why"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">01 · The foundation</div><h2>Why social and emotional learning matters</h2>
+ <p>SEL is the process through which children and adults develop skills to understand and manage emotions, set goals, show empathy, maintain relationships, and make responsible decisions. It supports learning because children are better able to participate when they feel safe, connected, and capable.</p></div>
+ <div class="grid">
+  <article class="card"><span class="icon">💛</span><span class="tag">Belonging</span><h3>Healthy relationships</h3><p>Children practice trust, empathy, cooperation, communication, and conflict resolution with caring adults and peers.</p></article>
+  <article class="card tint-coral"><span class="icon">🧠</span><span class="tag">Learning readiness</span><h3>Managing emotions</h3><p>Recognizing feelings and using coping strategies can help children return attention to play, relationships, and learning.</p></article>
+  <article class="card tint-gold"><span class="icon">🌱</span><span class="tag">Long-term growth</span><h3>Resilience and agency</h3><p>SEL gives children tools to navigate setbacks, ask for help, make decisions, and build confidence over time.</p></article>
+ </div>
+</div></section>
+
+<section style="background:#f2eee5" id="lifespan"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">02 · Development across time</div><h2>From prenatal development to adolescence</h2>
+ <p>Development is shaped by biology and experience together. Prenatal health and early relationships do not determine a child's future, but they can influence the foundations on which later social and emotional skills develop.</p></div>
+ <div class="split">
+  <div class="panel"><span class="icon">🤰</span><h3>Prenatal development and care</h3><p>During pregnancy, the developing brain and stress-response systems are influenced by maternal health, nutrition, sleep, access to prenatal care, exposure to substances, and significant stress. Support for the pregnant parent—including healthcare, emotional support, and reduced exposure to harmful substances—can promote healthier development.</p><p>High or prolonged stress and some prenatal exposures are associated with increased developmental risks. These are risk factors, not predictions: many influences interact, and supportive care can strengthen outcomes.</p></div>
+  <div class="panel tint-coral"><span class="icon">🫶</span><h3>Early childhood experiences</h3><p>Warm, predictable caregiving; responsive conversations; play; and safe opportunities to explore help children develop trust, language for emotions, early self-control, and relationship skills. Chronic adversity without adequate adult support can affect stress regulation, attention, behavior, and later mental health.</p><p>In adolescence, these foundations interact with puberty, identity development, peer relationships, school experiences, and current stressors. A secure, supportive environment can act as a protective factor and help young people build resilience.</p></div>
+ </div>
+ <div class="callout"><strong>Important reminder:</strong> Development is not a straight line. Temperament, disability, culture, language, family structure, community conditions, and individual experiences all matter. Milestones are guides—not a checklist for judging children.</div>
+</div></section>
+
+<section id="stages"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">03 · Milestones and classroom practice</div><h2>Three stages, practical ways to support each one</h2><p>Use these examples as broad developmental patterns. Children reach skills at different rates, and educators should adapt activities to individual strengths, communication styles, and support needs.</p></div>
+
+ <article class="stage">
+  <div class="stage-side"><div class="emoji">👶🏽</div><div class="age">BIRTH–12 MONTHS</div><h3>Infancy</h3><p>Trust, attachment, and the beginnings of emotional regulation.</p></div>
+  <div class="stage-content"><h4>Social and emotional milestones</h4><ul><li>Builds attachment with familiar caregivers and is soothed by responsive care.</li><li>Uses facial expressions, sounds, gestures, and crying to communicate needs and feelings.</li><li>Begins social smiling, shared attention, and back-and-forth interaction.</li><li>May show stranger anxiety or separation distress as familiar relationships become important.</li><li>Begins early self-regulation with adult co-regulation; independent regulation is still very limited.</li></ul>
+   <h4>Two classroom strategies</h4><div class="activity-grid">
+    <div class="activity"><b>1. Serve-and-return moments</b><p>Notice a baby's gaze, babble, or gesture; respond warmly with words, facial expression, and pauses. This builds connection and early communication.</p></div>
+    <div class="activity"><b>2. Predictable comfort routines</b><p>Use consistent greetings, songs, feeding/rest transitions, and a calm soothing routine. Name feelings gently: “You seem upset. I’m here.”</p></div>
+   </div>
+  </div>
+ </article>
+
+ <article class="stage">
+  <div class="stage-side"><div class="emoji">🧒🏽</div><div class="age">APPROXIMATELY 3–5 YEARS</div><h3>Early childhood</h3><p>Growing independence, emotional language, and cooperative play.</p></div>
+  <div class="stage-content"><h4>Social and emotional milestones</h4><ul><li>Names some basic emotions in self and others and begins connecting feelings to events.</li><li>Engages in pretend play and increasingly shares ideas, roles, and materials with peers.</li><li>Begins to take turns, follow simple group rules, and cooperate—with reminders and adult support.</li><li>Shows growing empathy, such as noticing when a friend is hurt or sad.</li><li>Practices waiting, shifting activities, and calming down, but may still need help during frustration.</li></ul>
+   <h4>Two classroom strategies</h4><div class="activity-grid">
+    <div class="activity"><b>1. Feelings check-in</b><p>Use an emotion chart or picture cards at arrival. Invite children to point, name a feeling, and choose a support such as a hug, quiet corner, or movement break.</p></div>
+    <div class="activity"><b>2. Cooperative story play</b><p>Read a story about a social problem, pause to ask “How might they feel?”, then role-play sharing, asking to join, or solving the problem together.</p></div>
+   </div>
+  </div>
+ </article>
+
+ <article class="stage">
+  <div class="stage-side"><div class="emoji">🧑🏽‍🎓</div><div class="age">APPROXIMATELY 12–18 YEARS</div><h3>Adolescence</h3><p>Identity, belonging, perspective-taking, and more complex regulation.</p></div>
+  <div class="stage-content"><h4>Social and emotional milestones</h4><ul><li>Explores identity, personal values, independence, and future goals.</li><li>Places increasing importance on peer relationships and belonging while continuing to need trusted adults.</li><li>Develops more sophisticated empathy, perspective-taking, and understanding of social situations.</li><li>Can reason about complex emotions and consequences, though strong feelings and stress may make regulation harder.</li><li>Practices decision-making, conflict resolution, and coping with academic, social, and developmental pressures.</li></ul>
+   <h4>Two classroom strategies</h4><div class="activity-grid">
+    <div class="activity"><b>1. Scenario circles</b><p>Discuss realistic, non-identifying scenarios about peer pressure, online conflict, or exclusion. Students identify perspectives, options, likely consequences, and safe ways to seek help.</p></div>
+    <div class="activity"><b>2. Stress-reset toolkit</b><p>Teach and practice brief breathing, grounding, movement, journaling, and help-seeking. Let students choose strategies that feel respectful and useful to them.</p></div>
+   </div>
+  </div>
+ </article>
+</div></section>
+
+<section class="selfreg" id="regulation"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">04 · A skill we teach</div><h2>What is self-regulation?</h2><p>Self-regulation is the developing ability to notice and manage emotions, attention, thoughts, and actions in ways that fit a situation. It includes calming the body, pausing before acting, shifting attention, and choosing a helpful response. It develops gradually and is supported first through co-regulation with trusted adults.</p></div>
+ <div class="grid">
+  <article class="card"><span class="icon">🌬️</span><h3>Emotional example</h3><p>A child feels frustrated when a block tower falls, takes a breath with an adult, and tries again or asks for help.</p></article>
+  <article class="card"><span class="icon">⏳</span><h3>Behavioral example</h3><p>A student waits for a turn in a game, even though they feel excited, by using a visual reminder and a practiced waiting routine.</p></article>
+  <article class="card"><span class="icon">🎯</span><h3>Attention example</h3><p>A learner notices they are distracted, moves to a quieter space, and returns to a task in a manageable step.</p></article>
+ </div>
+ <div style="height:28px"></div>
+ <div class="section-head"><h2 style="font-size:28px">Three ways teachers can model and encourage it</h2></div>
+ <div class="steps">
+  <div class="step"><div class="num">1</div><h3>Think aloud</h3><p>Model calm language: “I’m feeling frustrated. I’m going to pause, take a slow breath, and decide what to do next.” Show that adults use strategies too.</p></div>
+  <div class="step"><div class="num">2</div><h3>Teach, practice, repeat</h3><p>Explicitly teach breathing, counting, asking for a break, using a calm space, and naming emotions when students are already calm—not only during a crisis.</p></div>
+  <div class="step"><div class="num">3</div><h3>Co-regulate before correcting</h3><p>Use a steady voice, acknowledge the feeling, reduce demands briefly, offer two safe choices, and reconnect before problem-solving. Praise effort and strategy use.</p></div>
+ </div>
+</div></section>
+
+<section class="family" id="families"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">05 · School and home partnership</div><h2>Family strategies to use at home</h2><p>Families do not need special equipment or long lessons. Everyday routines, warm attention, play, and conversations offer meaningful opportunities to practice social and emotional skills.</p></div>
+ <div class="family-grid">
+  <article class="family-card"><span class="icon">👶🏽</span><h3>Infancy · Birth–12 months</h3><ul><li>Respond consistently to cries, sounds, and gestures; comfort helps babies begin to feel safe.</li><li>Talk, sing, smile, and copy baby's sounds during everyday care.</li><li>Keep predictable sleep, feeding, and play routines when possible.</li><li>Offer safe floor play and warm face-to-face interaction.</li></ul></article>
+  <article class="family-card"><span class="icon">🧒🏽</span><h3>Early childhood · 3–5 years</h3><ul><li>Name emotions during stories and daily events: “You look disappointed.”</li><li>Practice taking turns and solving small problems during games.</li><li>Create a calm-down spot with books, soft items, or drawing materials.</li><li>Model simple coping: breathe slowly, ask for help, and repair after conflict.</li></ul></article>
+  <article class="family-card"><span class="icon">🧑🏽‍🎓</span><h3>Adolescence · 12–18 years</h3><ul><li>Listen without immediately judging or fixing; ask open questions.</li><li>Make time for regular, low-pressure conversations and shared activities.</li><li>Collaboratively plan healthy sleep, screen boundaries, movement, and stress breaks.</li><li>Discuss online safety, peer pressure, consent, and how to reach a trusted adult.</li><li>Respect growing independence while keeping clear, caring limits.</li></ul></article>
+ </div>
+ <div class="callout"><strong>Partner with the school:</strong> Share what helps your child feel safe and calm, ask about classroom strategies, and agree on consistent language between home and school. Seek guidance from a pediatrician or qualified professional when concerns persist or interfere with daily life.</div>
+</div></section>
+
+<section id="safety"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">06 · Adolescent well-being</div><h2>Recognizing distress and responding with care</h2><p>Adolescence can bring emotional, social, and academic pressures. Talking openly about mental health, suicide, and self-harm in a calm, supportive way can reduce stigma and help students reach support. Educators are not expected to diagnose or provide therapy; they are an important bridge to help.</p></div>
+ <div class="warning">
+  <h3>Take warning signs seriously</h3>
+  <p>Possible warning signs include talking about wanting to die or feeling like a burden, hopelessness, withdrawing from friends or activities, major changes in mood or behavior, giving away valued possessions, or unexplained injuries that may indicate self-harm. A single sign does not establish risk, and changes should be considered in context. Do not promise secrecy when safety is at stake.</p>
+  <p><strong>What educators can do:</strong> Listen calmly and without judgment; thank the student for telling you; ask directly and sensitively whether they are thinking about suicide or hurting themselves; stay with the student if there is immediate concern; and follow school crisis, safeguarding, and mandated-reporting procedures. Notify the designated school mental-health professional and caregiver according to policy. Do not leave an at-risk student alone or attempt to manage the situation by yourself.</p>
+  <div class="crisis"><span>U.S. call or text 988 · Suicide & Crisis Lifeline</span><span>Immediate danger: call 911</span></div>
+  <p class="small">The 988 Lifeline is available in the United States for people experiencing emotional distress or suicidal thoughts, and for those supporting someone in crisis. For students, follow district procedures and connect families with qualified local services.</p>
+ </div>
+</div></section>
+
+<section id="sources" style="background:#f2eee5"><div class="wrap">
+ <div class="section-head"><div class="eyebrow">07 · Evidence-informed practice</div><h2>Scholarly resources</h2><p>The research below supports the importance of early relationships, attention to adversity and stress, and school-based SEL instruction.</p></div>
+ <div class="references">
+  <div class="ref"><strong>Shonkoff, J. P., & Garner, A. S. (2012).</strong> The lifelong effects of early childhood adversity and toxic stress. <em>Pediatrics, 129</em>(1), e232–e246. <a href="https://doi.org/10.1542/peds.2011-2663" target="_blank" rel="noopener">https://doi.org/10.1542/peds.2011-2663</a><br><span class="small">A developmental science review describing how early experiences and prolonged adversity can influence brain development, stress regulation, learning, behavior, and health across the lifespan. This report was retired by the AAP in 2021; it is included as a foundational scholarly source, not as current clinical guidance.</span></div>
+  <div class="ref"><strong>Durlak, J. A., Weissberg, R. P., Dymnicki, A. B., Taylor, R. D., & Schellinger, K. B. (2011).</strong> The impact of enhancing students’ social and emotional learning: A meta-analysis of school-based universal interventions. <em>Child Development, 82</em>(1), 405–432. <a href="https://doi.org/10.1111/j.1467-8624.2010.01564.x" target="_blank" rel="noopener">https://doi.org/10.1111/j.1467-8624.2010.01564.x</a><br><span class="small">A meta-analysis of 213 school-based SEL programs involving more than 270,000 students; it found improvements in social-emotional skills, behavior, attitudes, and academic performance.</span></div>
+  <div class="ref"><strong>Taylor, R. D., Oberle, E., Durlak, J. A., & Weissberg, R. P. (2017).</strong> Promoting positive youth development through school-based social and emotional learning interventions: A meta-analysis of follow-up effects. <em>Child Development, 88</em>(4), 1156–1171. <a href="https://doi.org/10.1111/cdev.12864" target="_blank" rel="noopener">https://doi.org/10.1111/cdev.12864</a><br><span class="small">A follow-up meta-analysis of 82 universal SEL interventions with 97,406 students; positive effects on social-emotional skills, attitudes, and well-being were found beyond the immediate intervention period.</span></div>
+ </div>
+ <p class="small" style="margin-top:20px">Educational note: Milestones and strategies on this site are general guidance, not diagnostic criteria or a substitute for individualized assessment. Adapt instruction to each learner and collaborate with families and qualified specialists.</p>
+</div></section>
+</main>
+<footer><div class="wrap"><strong>Growing Together · Social & Emotional Learning</strong><p>When adults create safe, responsive environments, children have more opportunities to connect, learn, and thrive.</p><a href="#top">Back to top ↑</a></div></footer>
+</body></html>
